@@ -1,0 +1,28 @@
+@page { size: letter; margin: 0.48in 0.55in; }
+@media print {
+  :root, body, .app, .desk, .resume-document, .resume-page { background: #ffffff !important; color: #111111 !important; }
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; box-shadow: none !important; text-shadow: none !important; }
+  .toolbar, .modal-backdrop, .skip-link { display: none !important; }
+  .desk { min-height: 0 !important; padding: 0 !important; }
+  .resume-document, .resume-document.view-two-page { display: block !important; width: auto !important; margin: 0 !important; }
+  .resume-page { width: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0.20in 0.20in !important; border: 0 !important; background: #ffffff !important; font-family: Arial, 'Liberation Sans', sans-serif !important; font-size: 8.5pt !important; line-height: 1.2 !important; }
+  .view-two-page .resume-page-two { break-before: page !important; page-break-before: always !important; }
+  .resume-header { margin-bottom: 12px !important; }
+  .resume-header h1 { color: #111111 !important; font-size: 20pt !important; margin-bottom: 5px !important; }
+  .headline, .contact-line, .entry-heading span, .project-role { color: #333333 !important; }
+  .contact-line { font-size: 8.1pt !important; line-height: 1.35 !important; margin: 3px 0 !important; }
+  .resume-page section { margin-bottom: 10px !important; }
+  .resume-page h2 { color: #0f3d6e !important; border-color: #9aa7b6 !important; font-size: 9.5pt !important; margin-bottom: 6px !important; padding-bottom: 3px !important; }
+  .resume-page h3 { font-size: 9pt !important; }
+  .resume-page p { margin: 3px 0 !important; }
+  .resume-page ul { margin-top: 2px !important; padding-left: 15px !important; }
+  .resume-page li { margin: 3px 0 !important; }
+  .experience { margin-bottom: 9px !important; break-inside: avoid !important; }
+  .project { margin-bottom: 10px !important; break-inside: avoid !important; }
+  .project h3 { color: #111111 !important; }
+  .skill-line, .education-line { margin: 3px 0 !important; }
+  a { color: #111111 !important; text-decoration: none !important; }
+  .phone-print { display: inline !important; }
+  .contact-phone button { display: none !important; }
+  .phone-screen { display: none !important; }
+}
